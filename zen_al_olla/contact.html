@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <img class="navbar-img" src="/logo z.jpg" alt="logo" />
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="mob.html">Mobiles</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+<!-- Contact Section -->
+<section class="contact">
+  <h1>Contact Us</h1>
+
+  <div class="contact-info">
+    <p><i class="fas fa-building"></i> ZEN AL OLLA GENERAL TRADING L.L.C</p>
+    <p><i class="fas fa-user"></i> Muhammad Fayyaz</p>
+    <p><i class="fas fa-map-marker-alt"></i> Office No. 203-B, 2nd Floor, Gargash Centre, Deira, Dubai, UAE</p>
+    <p><i class="fas fa-mail-bulk"></i> P.O. Box: 183125</p>
+
+    <p><i class="fas fa-phone-alt"></i> +971 4 225 2526 / +971 4 225 2275</p>
+
+  <form class="contact-form"
+    action="https://formspree.io/f/mldookpl"
+    method="POST"
+  >
+    <label>Your Name</label>
+    <input type="text" name="name" placeholder="Enter your name" required>
+
+    <label>Your Email</label>
+    <input type="email" name="email" placeholder="Enter your email" required>
+
+    <label>Your Message</label>
+    <textarea name="message" placeholder="Write your message" required></textarea>
+
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+ 
+ <!-- Phone Floating Button -->
+<a href="tel:0555769400" class="phone-float" target="_blank">
+  <i class="fas fa-phone"></i>
+</a>
+  <!-- Footer -->
+  <footer>
+    <div class="footer-section">
+      <p><i class="fas fa-user"></i> Muhammad Fayyaz</p>
+      <p><i class="fas fa-building"></i> ZEN AL OLLA GENERAL TRADING L.L.C</p>
+      <p><i class="fas fa-map-marker-alt"></i> Office No. 203-B, 2nd Floor, Gargash Centre, Deira, Dubai, UAE</p>
+      <p><i class="fas fa-mail-bulk"></i> P.O. Box: 183125</p>
+      <p>
+        <i class="fab fa-whatsapp"></i> 
+        <a href="https://wa.me/971555769400" target="_blank">+971 55 576 9400</a> |
+        <a href="https://wa.me/971558563150" target="_blank">+971 55 856 3150</a>
+      </p>
+      <p><i class="fas fa-phone-alt"></i> +971 4 225 2526 / +971 4 225 2275</p>
+      <p><i class="fas fa-envelope"></i> 
+        <a href="mailto:zenalollagentrld@gmail.com">zenalollagentrld@gmail.com</a>
+      </p>
+    </div>
+    <p class="footer-bottom">© 2025 ZEN AL OLLA GENERAL TRADING L.L.C | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
